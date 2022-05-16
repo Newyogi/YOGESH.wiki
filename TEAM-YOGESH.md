@@ -1,4 +1,4 @@
-# Welcome to team D9
+# Welcome to Team D9
 
 ## Team D9 prof. Sushant J
 ### Team Details:
